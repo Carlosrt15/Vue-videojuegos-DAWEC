@@ -1,0 +1,100 @@
+{
+  "desarrolladoras": [
+    {
+      "id": "1",
+      "nombre": "Nintendo"
+    },
+    {
+      "id": "2",
+      "nombre": "Rockstar Games"
+    },
+    {
+      "id": "3",
+      "nombre": "CD Projekt Red"
+    }
+  ],
+  "generos": [
+    {
+      "id": "1",
+      "nombre": "Plataformas"
+    },
+    {
+      "id": "2",
+      "nombre": "Acción"
+    },
+    {
+      "id": "3",
+      "nombre": "RPG"
+    }
+  ],
+  "videojuegos": [
+    {
+      "id": "1",
+      "titulo": "Super Mario Odyssey",
+      "idDesarrolladora": 1,
+      "idGenero": 1,
+      "anio": 2017,
+      "personajes": [
+        "Mario",
+        "Peach",
+        "Bowser"
+      ],
+      "valoraciones": [
+        9,
+        10,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "2",
+      "titulo": "Red Dead Redemption 2",
+      "idDesarrolladora": 2,
+      "idGenero": 2,
+      "anio": 2018,
+      "personajes": [
+        "Arthur Morgan",
+        "John Marston"
+      ],
+      "valoraciones": [
+        10,
+        9,
+        10
+      ]
+    },
+    {
+      "id": "3",
+      "titulo": "The Witcher 3",
+      "idDesarrolladora": 3,
+      "idGenero": 3,
+      "anio": 2015,
+      "personajes": [
+        "Geralt",
+        "Yennefer",
+        "Ciri"
+      ],
+      "valoraciones": [
+        10,
+        10,
+        9,
+        8
+      ]
+    },
+    {
+      "id": "1ea1",
+      "titulo": "Red Dead Redemption 1",
+      "idDesarrolladora": "2",
+      "idGenero": "3",
+      "anio": 2010,
+      "personajes": [
+        "John Marston",
+        "Jack Marston",
+        "Edgar Ross",
+        "Bill Williamson",
+        "Javier Escuella",
+        "Dutch van der Linde"
+      ],
+      "valoraciones": []
+    }
+  ]
+}
